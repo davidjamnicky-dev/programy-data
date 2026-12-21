@@ -1,0 +1,17 @@
+    h1, h2, h3,{
+        color: green;
+
+
+    }
+    h1{
+        color: blue;
+        font-size: 3em;
+        background-color: red;
+        text-align: center;
+        padding: 20px ;
+    }
+    h2{
+        background-color: #0af;
+        color: #cfcf00;
+        text-align: center;
+    }

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programy a data</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    main{
+      width: 70%;
+      margin-left: 0 auto;
+    }
+    section#menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+    div.block {
+      background-color: rgb(224, 187, 78);
+      border: 1px solid rgb(26, 26, 26);
+      border-radius: 10px; 
+      margin: 1%;
+      padding: 10px;
+      width: 30%;
+    }
+    .block h3 {
+      margin: 0;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      background-color: rgb(174, 107, 19);
+      padding: 10px;
+    }
+    .block h3 a{
+      color: yellow;
+      text-decoration: none;
+    }
+    .block h3 a:hover {
+      color: rgb(240, 234, 234);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 1000px) {
+      div.block {
+        width: 45%;
+      }
+    }
+    @media (max-width: 600px) {
+      main {
+        width: 90%;
+      }
+      section#menu {
+      flex-direction: column;
+    }
+    div.block {
+      width: 100%;
+    }
+  }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Programy a data</h1>
+    <h2>Obsah stránek</h2>
+  </header>
+  <main>
+    <section id="menu">
+      <div class="block">
+        <h3><a href="01/index.html">1:Programové a datové soubory</a></h3>
+        <p><img src="img/skola-logo.png" alt="Kapitola A"></p>
+        <ul>
+          <li><a href="#">Podkapitola 1</a></li>
+          <li><a href="#">Podkapitola 2</a></li>
+          <li><a href="#">Podkapitola 3</a></li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3><a href="02/index.html">2:Operační systémy</a></h3>
+        <p><img src="img/skola-logo.png" alt="Kapitola A"></p>
+        <ul>
+          <li><a href="#">Podkapitola 1</a></li>
+          <li><a href="#">Podkapitola 2</a></li>
+          <li><a href="#">Podkapitola 3</a></li>
+        </ul>
+      </div>
+    <div class="block">
+        <h3><a href="03/index.html">1:Programové a datové soubory</a></h3>
+        <p><img src="img/skola-logo.png" alt="Kapitola A"></p>
+        <ul>
+          <li><a href="#">Podkapitola 1</a></li>
+          <li><a href="#">Podkapitola 2</a></li>
+          <li><a href="#">Podkapitola 3</a></li>
+        </ul>
+      </div>
+    <div class="block">
+        <h3><a href="04/index.html">1:Programové a datové soubory</a></h3>
+        <p><img src="img/skola-logo.png" alt="Kapitola A"></p>
+        <ul>
+          <li><a href="#">Podkapitola 1</a></li>
+          <li><a href="#">Podkapitola 2</a></li>
+          <li><a href="#">Podkapitola 3</a></li>
+        </ul>
+      </div>
+    <div class="block">
+        <h3><a href="05/index.html">1:Programové a datové soubory</a></h3>
+        <p><img src="img/skola-logo.png" alt="Kapitola A"></p>
+        <ul>
+          <li><a href="#">Podkapitola 1</a></li>
+          <li><a href="#">Podkapitola 2</a></li>
+          <li><a href="#">Podkapitola 3</a></li>
+        </ul>
+      </div>
+    <div class="block">
+        <h3><a href="06/index.html">1:Programové a datové soubory</a></h3>
+        <p><img src="img/skola-logo.png" alt="Kapitola A"></p>
+        <ul>
+          <li><a href="#">Podkapitola 1</a></li>
+          <li><a href="#">Podkapitola 2</a></li>
+          <li><a href="#">Podkapitola 3</a></li>
+        </ul>
+      </div>
+    </section>
+    <footer>
+        <p><img src="img/skola-logo.png" alt="Logo školy"> </p>
+        <div>&copy; 2026, <b>David Jamnický</b>, &#x263c; <i>IT1</i></div>
+    </footer>
+  </main>
+</body>
+</html>
